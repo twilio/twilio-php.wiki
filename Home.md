@@ -3,10 +3,9 @@ Here you'll find some tips and tricks for using the `twilio-php` library.
 * [Twilio PHP reference documentation][reference]
 * [Twilio API reference documentation][twilio-docs]
 * [Debugging HTTP requests using the twilio-php library][debugging]
-* [Building the documentation locally][documentation]
 
-[reference]: http://readthedocs.org/docs/twilio-php/en/latest/
+[reference]: https://www.twilio.com/docs/libraries/reference/twilio-php/
 [twilio-docs]: http://twilio.com/docs/api/rest
-[debugging]: https://github.com/twilio/twilio-php/wiki/Debugging
-[documentation]: https://github.com/twilio/twilio-php/wiki/Documentation
+[debugging]: https://www.twilio.com/docs/libraries/php/usage-guide-5#debugging-api-requests
+
 
